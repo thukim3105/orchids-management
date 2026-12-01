@@ -1,0 +1,151 @@
+html {
+  overflow-y: scroll;
+}
+
+body:has(.navbar[data-bs-theme="purple"]),
+[data-bs-theme="purple"] {
+  /* Background & Text */
+  --bs-body-bg: #f3e8ff;
+  --bs-body-bg-rgb: 243, 232, 255;
+  --bs-body-color: #581c87;
+  --bs-body-color-rgb: 88, 28, 135;
+  --bs-emphasis-color: #581c87;
+  --bs-emphasis-color-rgb: 88, 28, 135;
+  --bs-secondary-color: #7e22ce;
+  --bs-secondary-color-rgb: 126, 34, 206;
+
+  /* Theme colors */
+  --bs-primary: #9333ea;
+  --bs-primary-rgb: 147, 51, 234;
+  --bs-secondary: #c084fc;
+  --bs-secondary-rgb: 192, 132, 252;
+  --bs-link-color: #7e22ce;
+  --bs-link-color-rgb: 126, 34, 206;
+  --bs-link-hover-color: #581c87;
+  --bs-link-hover-color-rgb: 88, 28, 135;
+  --bs-focus-ring-color: rgba(168, 85, 247, 0.25);
+
+  /* Components */
+  --bs-border-color: #e9d5ff;
+  --bs-card-bg: #f3e8ff;
+  --bs-tertiary-bg: #f3e8ff;
+  --bs-tertiary-bg-rgb: 243, 232, 255;
+  --bs-secondary-bg: #e9d5ff;
+  --bs-secondary-bg-rgb: 233, 213, 255;
+}
+
+/* Cards */
+body:has(.navbar[data-bs-theme="purple"]) .card,
+[data-bs-theme="purple"] .card {
+  --bs-card-bg: #f3e8ff;
+  --bs-card-color: #581c87;
+  --bs-card-border-color: #e9d5ff;
+}
+
+/* Primary buttons */
+body:has(.navbar[data-bs-theme="purple"]) .btn-primary,
+[data-bs-theme="purple"] .btn-primary {
+  --bs-btn-bg: #9333ea;
+  --bs-btn-border-color: #9333ea;
+  --bs-btn-color: #fff;
+
+  --bs-btn-hover-bg: #7e22ce;
+  --bs-btn-hover-border-color: #7e22ce;
+  --bs-btn-hover-color: #fff;
+
+  --bs-btn-active-bg: #581c87;
+  --bs-btn-active-border-color: #581c87;
+  --bs-btn-active-color: #fff;
+  --bs-btn-focus-shadow-rgb: 168, 85, 247;
+  --bs-btn-disabled-bg: #9333ea;
+  --bs-btn-disabled-border-color: #9333ea;
+}
+
+body:has(.navbar[data-bs-theme="purple"]) .btn-secondary,
+[data-bs-theme="purple"] .btn-secondary {
+  --bs-btn-bg: #c084fc;
+  --bs-btn-border-color: #c084fc;
+  --bs-btn-color: #581c87;
+  --bs-btn-hover-bg: #d8b4fe;
+  --bs-btn-hover-border-color: #d8b4fe;
+  --bs-btn-hover-color: #581c87;
+  --bs-btn-active-bg: #e9d5ff;
+  --bs-btn-active-border-color: #e9d5ff;
+  --bs-btn-active-color: #581c87;
+  --bs-btn-focus-shadow-rgb: 168, 85, 247;
+  --bs-btn-disabled-bg: #c084fc;
+  --bs-btn-disabled-border-color: #c084fc;
+  --bs-btn-disabled-color: #581c87;
+}
+
+/* Navbar */
+.navbar[data-bs-theme="purple"],
+[data-bs-theme="purple"] .navbar {
+  --bs-body-bg: #f3e8ff;
+  --bs-body-bg-rgb: 243, 232, 255;
+  background-color: var(--bs-body-bg);
+}
+
+/* Modal */
+body:has(.navbar[data-bs-theme="purple"]) .modal-content,
+[data-bs-theme="purple"] .modal-content {
+  --bs-modal-bg: #f3e8ff;
+  --bs-modal-color: #581c87;
+  --bs-modal-border-color: #e9d5ff;
+}
+
+/* Badges */
+[data-bs-theme="purple"] .badge-purple {
+  background-color: #9333ea;
+  color: #fff;
+}
+
+.btn-like {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #0d6efd;
+  --bs-btn-border-color: #0d6efd;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #0b5ed7;
+  --bs-btn-hover-border-color: #0a58ca;
+  --bs-btn-focus-shadow-rgb: 49, 132, 253;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #0a58ca;
+  --bs-btn-active-border-color: #0a53be;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #0d6efd;
+  --bs-btn-disabled-border-color: #0d6efd;
+}
+
+.bg-special {
+  background-color: #9333ea;
+  color: #fff;
+}
+
+/* Keep Bootstrap outline filters on the active theme accent. */
+body:has(.navbar[data-bs-theme="purple"]) .btn-outline-primary {
+  --bs-btn-color: #9333ea;
+  --bs-btn-border-color: #9333ea;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #9333ea;
+  --bs-btn-hover-border-color: #9333ea;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #7e22ce;
+  --bs-btn-active-border-color: #7e22ce;
+}
+
+.modal-body > dl dt,
+.modal-body > dl dd {
+  flex: 0 0 auto;
+  margin-bottom: 1rem;
+}
+
+.modal-body > dl dt {
+  width: 33.333333%;
+  color: var(--bs-secondary-color);
+  font-weight: 400;
+}
+
+.modal-body > dl dd {
+  width: 66.666667%;
+  text-align: right;
+}
